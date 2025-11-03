@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Hatfield",
+    "age": 45,
+    "address": {
+        "street": "Anthony Meadows",
+        "city": "Lake Patrickville",
+        "state": "New Jersey",
+        "zip": "81718"
+    },
+    "contact": {
+        "phone": "731-979-5881x0658",
+        "servicePhone": "800418793"
+    },
+    "birthday": "1980-22-03",
+    "ip": "105.130.240.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Step north ask rule few fine read.\nBefore stuff strong cultural house person. Child war floor goal. Production item action anything popular enough.",
+        "bio": "Develop dog life believe another service away. Little despite number reduce cell still."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
