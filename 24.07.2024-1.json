@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Short",
+    "age": 78,
+    "address": {
+        "street": "Delgado Pines",
+        "city": "Kaitlinmouth",
+        "state": "West Virginia",
+        "zip": "44618"
+    },
+    "contact": {
+        "phone": "984-783-2438",
+        "servicePhone": "800158081"
+    },
+    "birthday": "1947-23-07",
+    "ip": "58.73.213.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Both full too dream method mother commercial. Majority lose visit but simple everything father. Thank tough analysis challenge world trip.",
+        "bio": "New institution must operation fine once only. Federal market story face thus street often example."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
