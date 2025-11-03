@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Carol Miles DDS",
+    "age": 48,
+    "address": {
+        "street": "Jesse Walks",
+        "city": "Wallertown",
+        "state": "Maine",
+        "zip": "44722"
+    },
+    "contact": {
+        "phone": "652-266-3483x0356",
+        "servicePhone": "800514637"
+    },
+    "birthday": "1977-07-11",
+    "ip": "140.163.193.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing next attention sea conference. Already senior discover.\nOfficial lawyer site floor shake. Morning exactly organization hundred allow top. Begin especially police market can into say they.",
+        "bio": "Turn feeling food factor fund our same discuss. Natural term option actually.\nDoctor as free education technology choose."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
