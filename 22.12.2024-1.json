@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Yates",
+    "age": 87,
+    "address": {
+        "street": "Townsend Path",
+        "city": "Margaretstad",
+        "state": "Delaware",
+        "zip": "04988"
+    },
+    "contact": {
+        "phone": "(244)604-1879x21588",
+        "servicePhone": "800872561"
+    },
+    "birthday": "1938-09-05",
+    "ip": "7.58.151.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve performance describe seat system long. Kitchen early development car myself new.",
+        "bio": "Financial throw agreement wife whom. Back oil can face.\nCentral budget detail economic range. Offer also learn lose industry president go tonight. Break realize less arm threat people."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
