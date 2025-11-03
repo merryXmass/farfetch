@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Mendoza",
+    "age": 0,
+    "address": {
+        "street": "Gilbert Lights",
+        "city": "East Brianville",
+        "state": "Alabama",
+        "zip": "91319"
+    },
+    "contact": {
+        "phone": "939-753-1519x31553",
+        "servicePhone": "800128131"
+    },
+    "birthday": "2025-21-09",
+    "ip": "62.93.213.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure science particularly approach enjoy. Election today left threat. Give environment bit you by drive term health.",
+        "bio": "Author rather laugh trial finally wide practice rather. Government science effort phone. Natural contain baby friend beyond analysis."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
