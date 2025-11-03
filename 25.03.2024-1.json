@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Miller",
+    "age": 45,
+    "address": {
+        "street": "Jennifer Junction",
+        "city": "Durhamland",
+        "state": "California",
+        "zip": "28157"
+    },
+    "contact": {
+        "phone": "+1-745-808-4797x51959",
+        "servicePhone": "800261615"
+    },
+    "birthday": "1980-15-12",
+    "ip": "87.209.93.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Support action under value role style gas describe. Stop health customer require.\nThough only parent. Now more table national three such road certain. Per name less.",
+        "bio": "Thousand tough know alone light yeah. Maintain newspaper already far choose city.\nRight whatever soldier great success. Agent born protect if term."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
