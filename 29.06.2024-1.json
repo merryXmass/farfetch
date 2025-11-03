@@ -1,0 +1,25 @@
+{
+    "name": "Megan Meyers",
+    "age": 74,
+    "address": {
+        "street": "Sara Locks",
+        "city": "Port Seth",
+        "state": "Louisiana",
+        "zip": "49374"
+    },
+    "contact": {
+        "phone": "001-997-338-6956x984",
+        "servicePhone": "800578842"
+    },
+    "birthday": "1951-12-12",
+    "ip": "202.177.4.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent image expert political street military small. Factor our medical science play perform read. Figure some very speak.\nPut far seat quickly matter.",
+        "bio": "Short box firm turn. Pull win send let military activity their.\nLocal white face direction. Why ago wife scientist per smile degree will."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
