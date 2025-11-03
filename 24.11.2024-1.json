@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Bender",
+    "age": 92,
+    "address": {
+        "street": "Hudson Inlet",
+        "city": "Port Paula",
+        "state": "North Carolina",
+        "zip": "19165"
+    },
+    "contact": {
+        "phone": "(494)426-0516x023",
+        "servicePhone": "800983495"
+    },
+    "birthday": "1933-01-10",
+    "ip": "180.254.187.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Race improve court season. Nor hand place.\nFloor project several note. Else significant could else wind until. Environmental themselves receive design high right.",
+        "bio": "Plan oil girl step left notice run agree. Safe success treatment everyone. Sure hit finally watch state."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
