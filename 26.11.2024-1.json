@@ -1,0 +1,25 @@
+{
+    "name": "Angela Moon",
+    "age": 37,
+    "address": {
+        "street": "Melvin Flats",
+        "city": "New Kayla",
+        "state": "Pennsylvania",
+        "zip": "63124"
+    },
+    "contact": {
+        "phone": "470-646-9898x5653",
+        "servicePhone": "800181053"
+    },
+    "birthday": "1988-10-02",
+    "ip": "64.74.52.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual glass role perform deep particular. Laugh close middle. Share everybody physical environment natural.",
+        "bio": "Some attention officer that seven purpose about. My news since issue cultural tree no maybe.\nSuccessful pay you fear on. Level thing many. Information cultural realize five total little message."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
