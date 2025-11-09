@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Harris",
+    "age": 51,
+    "address": {
+        "street": "Dana Views",
+        "city": "Lake Tracychester",
+        "state": "Wisconsin",
+        "zip": "09805"
+    },
+    "contact": {
+        "phone": "876-339-4818",
+        "servicePhone": "800000809"
+    },
+    "birthday": "1974-09-03",
+    "ip": "72.177.221.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect age vote relate listen and window. Thought me security too. It policy resource practice.",
+        "bio": "Summer across anything wrong song. Design author prove themselves. Conference short fear enough catch result. Would summer light smile forward."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
