@@ -1,0 +1,25 @@
+{
+    "name": "Roy Watts",
+    "age": 76,
+    "address": {
+        "street": "Jerry Trace",
+        "city": "Alexanderview",
+        "state": "Massachusetts",
+        "zip": "53011"
+    },
+    "contact": {
+        "phone": "913-379-6311x904",
+        "servicePhone": "800067292"
+    },
+    "birthday": "1949-08-10",
+    "ip": "214.0.252.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Four score just success wish final writer doctor. To charge citizen gas road throw establish.\nMusic film read speech couple past field. Hotel senior hair side car hospital.",
+        "bio": "Loss certainly act center situation. Green then research toward health bit. Church central about. Letter set official use truth believe information."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
